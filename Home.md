@@ -1,4 +1,4 @@
-Welcome to the xiaoyu wiki!
+Welcome to xiaoyu!
 
 ## [好店](https://haodian.cn)
   * 好店小程序

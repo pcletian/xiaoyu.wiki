@@ -1,1 +1,1 @@
-生活消费门户.[好店](http://www.haodian.cn).厦门
+生活消费门户.[好店好生活](http://www.haodian.cn).中国厦门

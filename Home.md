@@ -16,3 +16,4 @@ Welcome to xiaoyu!
 ## 招聘岗位
   * [php工程师](https://github.com/pcletian/xiaoyu/wiki/php)
   * 运维工程师
+  * UI设计
